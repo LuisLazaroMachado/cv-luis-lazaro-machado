@@ -12,7 +12,6 @@ Experienced in developing end-to-end software solutions, machine learning models
 
 ## Resume
 
-- [Download CV (PDF)](./CV_Luis_Lazaro_Machado.pdf)
 - LinkedIn: www.linkedin.com/in/luis-isaac-lazaro-machado-9295a7106
 - [GitHub](https://github.com/LuisLazaroMachado)
 
