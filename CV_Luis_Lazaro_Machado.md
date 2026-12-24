@@ -177,7 +177,7 @@ Proyecto de planificación y documentación; la arquitectura de microservicios, 
 - **Learn SQL Basics for Data Science** (Coursera): consultas, análisis de datos y Apache Spark. https://coursera.org/share/5e3ea4ea4cb324c903d65940e2007c8e
 - **Python for Everybody** (University of Michigan, Coursera): estructuras de datos, APIs, bases de datos y visualización. https://coursera.org/share/a95f6c0a82fc59b09b3ab735a13ba954
 - **Machine Learning with TensorFlow on Google Cloud** (Google Cloud, Coursera): creación, optimización y despliegue de modelos. https://coursera.org/share/e0108b18471388b0449b2dc06f2bf90f
-- **Scrum Fundamentals Certified, SFC** (SCRUMstudy).
+- **Scrum Fundamentals Certified, SFC** (SCRUMstudy). https://www.scrumstudy.com/certification/verify?type=SFC&number=1027041
 - **RCP de alta calidad y uso del DEA en adultos** (https://wayki.pe/ S.A.C., 4,5 horas).
 
 ## Formación complementaria
